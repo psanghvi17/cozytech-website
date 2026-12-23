@@ -1,0 +1,12 @@
+{
+    "name": "CozyTech",
+    "short_name": "CozyTech",
+    "start_url": "/",
+    "display": "browser",
+    "background_color": "#17223f",
+    "theme_color": "#17223f",
+    "icons": [
+        { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+        { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    ]
+}
